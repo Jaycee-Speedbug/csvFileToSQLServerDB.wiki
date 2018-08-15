@@ -1,4 +1,4 @@
-Welcome to the csvFileToSQLServerDB wiki!
+Bienvenu sur le Wiki csvFileToSQLServerDB !
 
 La simulation WildLife repose sur l'utilisation d'une carte de jeu définissant un plateau avec des zones de natures différentes, simulant un espace naturel.<br>
 Le stockage de cette carte est réalisé par le biais d'un fichier .csv qui a l'avantage d'être facile à éditer avec un tableur. Mais ce stockage n'est pas sécurisé.<br>
